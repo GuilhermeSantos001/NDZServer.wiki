@@ -6,3 +6,6 @@
 
 # Conclusão
 > Agora temos um usuário com privilégios para ler e escrever no banco de dados NDZServer no mongoDB
+
+# Dica
+> Para colar uma linha de comando no CMD, copie a linha e use o botão direito do mouse
