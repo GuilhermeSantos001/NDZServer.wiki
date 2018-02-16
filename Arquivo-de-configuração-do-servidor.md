@@ -1,11 +1,11 @@
 # Path
-> O caminho para o servidor
+> O caminho para o servidor. O servidor principal por padrão usa o caminho: **/main**
 
 # Port
-> A porta do servidor
+> A porta do servidor. A porta que o servidor escuta por padrão é **9876**
 
 # Name
-> Nome do servidor
+> Nome do servidor. O nome padrão do servidor é **NDZServer**
 
 # Version
 > Versão do servidor
