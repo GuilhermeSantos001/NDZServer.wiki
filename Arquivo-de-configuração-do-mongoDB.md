@@ -11,6 +11,6 @@
 > Nome do banco a ser usado para armazenar as informações do fórum
 
 # Arquivo Padrão
-- [Raw](https://raw.githubusercontent.com/GuilhermeSantos001/NDZServer/master/configs/mongodb.json)
+- [mongodb.json](https://pastebin.com/raw/WTMFdhsB)
 
 
