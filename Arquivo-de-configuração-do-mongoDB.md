@@ -10,7 +10,7 @@
 # DB
 > Nome do banco a ser usado para armazenar as informações do fórum
 
-# Arquivo Padrão
+# Padrão
 - [mongodb.json](https://pastebin.com/raw/WTMFdhsB)
 
 
