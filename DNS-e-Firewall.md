@@ -2,6 +2,8 @@
 > Você pode usar o [noip](https://www.noip.com/) para ter um DNS free
 
 # Crie seu DNS
+> Se o seu roteador tiver a função **IP Dinâmico** faça uma reserva de IP fixo no DHCP
+
 ![Exemplo_1](https://i.imgur.com/V5pa6M7.png)
 
 # Baixe o aplicativo para atualizar o seu DNS
