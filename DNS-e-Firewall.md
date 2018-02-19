@@ -31,6 +31,7 @@
 
 # TCP e UDP
 > Você vai criar 2 regras uma para TCP e outra igual para UDP
+
 ![Exemplo_8](https://i.imgur.com/gWfM0IH.png)
 ***
 > Termine a configuração, o restante das opções são particulares do usuário
