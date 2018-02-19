@@ -1,3 +1,6 @@
+# Language
+> Idioma da conta do usuário
+
 # Email
 > Endereço de email da conta, usado como chave para impedir outras contas com o mesmo valor de email
 
