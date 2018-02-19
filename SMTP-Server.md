@@ -1,6 +1,9 @@
 # Servidor para teste
 > Você pode usar o [ethereal.email](https://ethereal.email/messages) para fazer o envio de email para teste
 
+# Crie sua conta clicando no **Create Ethereal Account**
+![Create Ethereal Account](https://i.gyazo.com/885b6bba90bff883a9fd58337ee03168.png)
+
 # Estrutura para fazer os testes
 > [Arquivo para teste](https://pastebin.com/raw/euaB7RQD)
 
