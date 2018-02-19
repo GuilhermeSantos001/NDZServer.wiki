@@ -37,6 +37,7 @@
 
 # Aplique o node.js as regras
 > Abra suas regras e vá até **Programas e Serviços** e coloque o caminho do seu executável **node.exe**
+
 ![Exemplo_9](https://i.imgur.com/Xzeu2h1.png)
 
 # Para finalizar libere a porta do servidor no seu roteador
