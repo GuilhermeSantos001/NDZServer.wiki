@@ -37,7 +37,7 @@
 > Termine a configuração, o restante das opções são particulares do usuário
 
 # Aplique o node.js as regras
-> Abra suas regras e vá até **Programas e Serviços** e coloque o caminho do seu executável **node.exe**
+> Abra as regras que você acabou de criar e vá até **Programas e Serviços** e coloque o caminho do seu executável **node.exe**
 
 ![Exemplo_9](https://i.imgur.com/Xzeu2h1.png)
 
