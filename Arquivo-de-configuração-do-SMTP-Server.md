@@ -18,3 +18,6 @@
 
 # EmailFrom
 > Endereço de email do remetente
+
+# Padrão
+[SMTP.json](https://pastebin.com/raw/qgdUXhkY)
