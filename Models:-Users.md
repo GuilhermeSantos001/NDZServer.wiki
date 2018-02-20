@@ -24,3 +24,6 @@
 
 # DateCreated
 > Registro da criação da conta do usuário
+
+# VerifyAccount
+> Registro de confirmação da criação da conta do usuário
