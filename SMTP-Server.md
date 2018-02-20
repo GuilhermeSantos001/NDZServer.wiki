@@ -1,3 +1,6 @@
+# Nodemailer
+> O [Nodemailer](https://nodemailer.com/about/) é um módulo para aplicações Node.js para facilitar o envio de e-mails. O projeto começou por volta de 2010, quando não havia uma opção para enviar mensagens de e-mail, hoje é a solução que a maioria dos usuários do Node.js usam por padrão.
+
 # Servidor para teste
 > Você pode usar o [ethereal.email](https://ethereal.email/messages) para fazer o envio de email para teste
 
