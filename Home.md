@@ -4,4 +4,4 @@ Bem-vindo(a) ao **Wiki** do código. Essas páginas destinam-se principalmente a
 
 Consulte a barra lateral (à direita) para ver toda a documentação.
 
-Se você está procurando mais informações sobre o uso do NDZServer, crie um [Issues](https://github.com/GuilhermeSantos001/NDZServer/issues) você pode usar o [Label](https://github.com/GuilhermeSantos001/NDZServer/labels)(**Ajuda**, **Questão**, **Dúvida**)
+Se você está procurando mais informações sobre o uso do NDZServer, crie um [Issues](https://github.com/GuilhermeSantos001/NDZServer/issues) você pode usar o [Label](https://github.com/GuilhermeSantos001/NDZServer/labels)(**Ajuda**, **Questão** ou **Dúvida**)
