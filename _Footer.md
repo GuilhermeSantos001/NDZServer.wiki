@@ -1,0 +1,2 @@
+**Deseja contribuir com a Wiki?**
+> Crie sua documentação e faça um [Pull requests](https://github.com/GuilhermeSantos001/NDZServer/pulls) com o [Label](https://github.com/GuilhermeSantos001/NDZServer/labels)(**Wiki**)
